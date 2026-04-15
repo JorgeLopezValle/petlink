@@ -109,6 +109,7 @@ pipeline {
                         sh """
                             docker run -d \
                             --name ${containerName} \
+                            --network home_net \
                             -p ${port}:8080 \
                             -e DB_URL="\${DB_URL}" \
                             -e DB_USERNAME="\${DB_USERNAME}" \
