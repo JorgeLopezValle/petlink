@@ -124,7 +124,7 @@ La interfaz es responsive: el menú se pliega y las tarjetas se adaptan al ancho
 ## Cómo funciona
 
 ```mermaid
-flowchart LR
+flowchart TD
     N["Navegador"] -->|"HTML, formularios y sesión HTTP"| A
     subgraph A["PetLink · Spring Boot"]
         direction TB
